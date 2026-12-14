@@ -31,6 +31,6 @@ export const WHATSAPP_CUSTOM_HREF = `${WHATSAPP_HREF}?text=${encodeURIComponent(
 )}`;
 
 export const SOCIAL = {
-  instagram: "https://www.instagram.com/influexemedia/",
+  instagram: "https://www.instagram.com/influexe.co?dmpr=Zjhmcm54MDk3aHFo",
   threads: "https://www.threads.com/@influexemedia",
 } as const;
