@@ -78,7 +78,7 @@ const organizationSchema = {
   url: SITE.url,
   email: SITE.email,
   logo: `${SITE.url}/influexe-logo.png`,
-  sameAs: ["https://www.instagram.com/influexemedia/", "https://www.threads.com/@influexemedia"],
+  sameAs: ["https://www.instagram.com/influexe.co?dmpr=Zjhmcm54MDk3aHFo", "https://www.threads.com/@influexemedia"],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "sales",
